@@ -77,7 +77,7 @@ class Pez:
         img = pygame.transform.scale(base, (ancho, self.h))
 
         # inclinación leve según la ondulación
-        img = pygame.transform.rotate(img, 1 * math.sin(self.fase))
+        #img = pygame.transform.rotate(img, 1 * math.sin(self.fase))
 
         screen.blit(img, img.get_rect(center=self.pos))
 
